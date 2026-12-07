@@ -1,0 +1,6 @@
+.verify/
+*.obj
+*.lst
+*.exe
+*.map
+__pycache__/
