@@ -1,0 +1,6 @@
+*.BIN binary
+*.EXE binary
+*.BAT text eol=crlf
+*.CMD text eol=crlf
+*.ASM text eol=crlf
+*.INC text eol=crlf

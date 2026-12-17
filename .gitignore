@@ -2,5 +2,6 @@
 *.obj
 *.lst
 *.exe
+!final/ORBIT.EXE
 *.map
 __pycache__/
